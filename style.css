@@ -1,0 +1,10 @@
+:root{color-scheme:dark}
+body{margin:0;background:#000;color:#fff;font:17px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+main{max-width:640px;margin:0 auto;padding:48px 20px 72px}
+h1{font-size:44px;line-height:1;margin:0 0 28px;font-weight:800;text-transform:uppercase}
+h1 span{color:#5bdb6b}
+h2{font-size:21px;margin:36px 0 8px}
+a{color:#5bdb6b}
+li{margin:8px 0}
+nav{margin:0 0 32px}
+nav a{margin-right:18px}
